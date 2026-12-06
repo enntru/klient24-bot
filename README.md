@@ -6,6 +6,15 @@
 
 ---
 
+<img width="797" height="929" alt="Снимок экрана 2026-12-06 155204" src="https://github.com/user-attachments/assets/f8998d63-6113-4eac-92f3-14efeb20334f" />
+<img width="818" height="938" alt="Снимок экрана 2026-12-06 155317" src="https://github.com/user-attachments/assets/94267dd5-122c-40dd-8863-fa733353387a" />
+<img width="507" height="302" alt="Снимок экрана 2026-12-06 155343" src="https://github.com/user-attachments/assets/993732f9-28b8-493e-af81-4d77647ea449" />
+<img width="754" height="313" alt="Снимок экрана 2026-12-06 155743" src="https://github.com/user-attachments/assets/6a2beb1f-b456-435e-a8d6-d4b7ec2f1faf" />
+<img width="369" height="148" alt="Снимок экрана 2026-12-06 155752" src="https://github.com/user-attachments/assets/4d1e4e98-c856-47d7-aa6d-8bfb3cb9001b" />
+
+
+
+
 ## ✨ Что умеет
 
 | Раздел | Описание |
@@ -112,15 +121,6 @@ klient24-bot/
 
 ---
 
-## 📈 Следующие шаги (для развития демо)
-
-1. **Скриншоты/GIF** — сними форму и уведомление, вставь в README на GitHub (портфолио без скриншотов не считается).
-2. **GitHub** — `git init` → запушь репозиторий (`.env` и `leads.db` уже в `.gitignore`, секреты не утекут).
-3. **Деплой на VPS** — чтобы бот работал 24/7, а не только пока открыт PyCharm (Timeweb/FirstVDS ≈ 150 ₽/мес, Python ставится в пару команд).
-4. **Демо №2** — бот записи на услуги (следующий проект в плане).
-5. **MAX-версия** — тот же бот в мессенджере MAX: вход в горячий рынок миграций 2026 года.
-
----
 
 ## 🔧 Возможные проблемы
 
