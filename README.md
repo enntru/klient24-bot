@@ -6,6 +6,8 @@
 
 ---
 
+@moy_klient247_bot  ------ НИК БОТА (ВСТАВЬТЕ В ТЕЛЕГРАММ И ПРОВЕРЬТЕ САМИ)
+
 <img width="797" height="929" alt="Снимок экрана 2026-12-06 155204" src="https://github.com/user-attachments/assets/f8998d63-6113-4eac-92f3-14efeb20334f" />
 <img width="818" height="938" alt="Снимок экрана 2026-12-06 155317" src="https://github.com/user-attachments/assets/94267dd5-122c-40dd-8863-fa733353387a" />
 <img width="507" height="302" alt="Снимок экрана 2026-12-06 155343" src="https://github.com/user-attachments/assets/993732f9-28b8-493e-af81-4d77647ea449" />
